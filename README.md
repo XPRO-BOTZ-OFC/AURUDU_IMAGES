@@ -1,0 +1,1 @@
+# AURUDU_IMAGES
